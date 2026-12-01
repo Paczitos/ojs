@@ -1,0 +1,158 @@
+{
+ "start": "2026-12-01T12:19:32.010Z",
+ "round": 0,
+ "idle": 0,
+ "errors": 0,
+ "status": "pass",
+ "history": [
+  {
+   "at": "2026-12-01T12:20:44.999Z",
+   "mode": "manual",
+   "status": "pass",
+   "fails": 0,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "url": null,
+  "root": null,
+  "kind": "place",
+  "category": "orquestra jovem",
+  "primary": "Enviar mensagem",
+  "rounds": 3,
+  "start": "2026-12-01T12:19:32.010Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "fp": "0badd16df4b71ca4",
+ "page": "index.html",
+ "found": {
+  "fails": [],
+  "warns": [
+   {
+    "check": "scroll-reveal",
+    "where": "section#ensaios > div.wrap > div.grid.grid--top > figure.pl-photo.span-6",
+    "msg": "starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"Enviar mensagem\"",
+    "msg": "\"Enviar mensagem\" does not start with a verb (book, buy, try, start, get, see...)",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#ensaios / section#contato",
+    "msg": "313px between these sections, +32% against the median 237px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-set",
+    "where": "main#top > section.hero.hero--place > picture.hero__bg > img \"photo-f15602176-960.jpg\"",
+    "msg": "3 photographs in more than one look: saturation from 0.33 to 0.75; the odd one out is photo-f15602176-960.jpg",
+    "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-credit",
+    "where": "(the page text)",
+    "msg": "1 library source (wikimedia): the page credits wikimedia; confirm each shows the client's own product, place or people",
+    "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "skip-link",
+    "where": "header.nav > div.wrap.nav__bar > a.skip-link:nth-of-type(1) \"Ir ao conteúdo\"",
+    "msg": "the first Tab stop is \"Ir ao conteúdo\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+    "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"enviar mensagem\"",
+    "msg": "\"enviar mensagem\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "assumed",
+    "where": "div.wrap > div.hero-text > div.hero__text > p.hero__lead \"Ensaios de terça e quinta, 19h às 21h20.\"",
+    "msg": "5 facts marked as assumed, for the report: \"Ensaios de terça e quinta, 19h às 21h20.\", \"19h às 21h20\", \"9h às 11h40\", \"Terça e quinta 19h às 21h20 Sábado 9h às 11h40 Demais dias F\", \"Terça e quinta 19h às 21h20 Sábado 9h às 11h40 Demais dias F\"",
+    "fix": "list each assumed fact in the report for the client to confirm, or take it from the brief",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "form-send",
+    "where": "section#contato > div.wrap > form.form \"mailto:contato@orquestrajovem.example\"",
+    "msg": "the form opens a mail to contato@orquestrajovem.example: a stand-in until the client gives its form address; list it in the report",
+    "fix": "send the form to the client's address (data-endpoint) and show the confirmation only after it answers; list a mailto stand-in in the report",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--place / section#ensaios",
+    "msg": "119px between these sections, -47% against the median 223px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-set",
+    "where": "main#top > section.hero.hero--place > picture.hero__bg > img \"photo-f15602176-780x975.jpg\"",
+    "msg": "2 photographs in more than one look: saturation from 0.33 to 0.75; the odd one out is photo-f15602176-780x975.jpg",
+    "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 69,
+   "layout": 3
+  }
+ },
+ "open": [],
+ "waived": [],
+ "warnCount": 11,
+ "at": "2026-12-01T12:20:45.000Z"
+}

@@ -1,0 +1,25 @@
+{
+  "palettes": [
+    "stone-blueprint"
+  ],
+  "types": [
+    "rethink"
+  ],
+  "dealt": [
+    "rethink",
+    "garamond",
+    "nunito"
+  ],
+  "moments": [
+    {
+      "id": "word-highlight",
+      "at": "2026-12-01T11:20:21.365Z",
+      "seed": "ea6db30a"
+    },
+    {
+      "id": "photo-chapters",
+      "at": "2026-12-01T11:20:21.365Z",
+      "seed": "ea6db30a"
+    }
+  ]
+}
